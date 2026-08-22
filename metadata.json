@@ -1,0 +1,6 @@
+{
+  "name": "V Travels",
+  "description": "Official Travel & Tour Agency in Skardu, Gilgit-Baltistan, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

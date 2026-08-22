@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --natural-bg: #FDFCF9;
+    --natural-card: #F2EDE4;
+    --natural-card-white: #FFFFFF;
+    --natural-border: #E5D9C3;
+    --natural-forest: #3D4A3E;
+    --natural-forest-dark: #2A342B;
+    --natural-amber: #D97706;
+    --natural-amber-hover: #B45309;
+    --natural-text: #2D2D2D;
+    --natural-muted: #8D867C;
+  }
+
+  body {
+    background-color: var(--natural-bg);
+    color: var(--natural-text);
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  }
+}
+
+/* Custom Theme helper utility classes for Natural Tones */
+.bg-natural-bg { background-color: #FDFCF9; }
+.bg-natural-card { background-color: #F2EDE4; }
+.bg-natural-forest { background-color: #3D4A3E; }
+.bg-natural-forest-dark { background-color: #2A342B; }
+.bg-natural-amber { background-color: #D97706; }
+.hover\:bg-natural-amber-hover:hover { background-color: #B45309; }
+.hover\:bg-natural-forest-dark:hover { background-color: #2A342B; }
+
+.text-natural-forest { color: #3D4A3E; }
+.text-natural-amber { color: #D97706; }
+.text-natural-text { color: #2D2D2D; }
+.text-natural-muted { color: #8D867C; }
+
+.border-natural-border { border-color: #E5D9C3; }
+.border-natural-forest { border-color: #3D4A3E; }
+
+/* Smooth transitions */
+* {
+  border-color: #E5D9C3;
+}
