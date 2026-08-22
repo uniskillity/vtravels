@@ -175,12 +175,23 @@ export const HomePage: React.FC = () => {
             <p className="text-xs text-[#8D867C] leading-relaxed">
               Direct assistance requesting domestic flight tickets from Islamabad, Lahore, and Karachi to Skardu & Gilgit Airports.
             </p>
-            <a
-              href="/airline-tickets"
-              className="inline-flex items-center text-xs font-bold text-[#D97706] uppercase tracking-wider hover:underline"
-            >
-              Request Tickets <ArrowRight className="w-3.5 h-3.5 ml-1" />
-            </a>
+            <div className="flex items-center gap-3 pt-1">
+              <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLSdUFPouNoiypBo8sTesugBspe_KnePnmUC6ph6JkoZ7r-WQYQ/viewform?pli=1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center text-xs font-bold text-[#D97706] uppercase tracking-wider hover:underline"
+              >
+                Book Now (Form) <ArrowRight className="w-3.5 h-3.5 ml-1" />
+              </a>
+              <span className="text-[#8D867C]">•</span>
+              <a
+                href="/airline-tickets"
+                className="inline-flex items-center text-xs font-semibold text-[#3D4A3E] hover:underline"
+              >
+                Live Schedules
+              </a>
+            </div>
           </div>
 
           <div className="bg-white p-6 rounded-2xl border border-[#E5D9C3] shadow-xs hover:shadow-md transition-all space-y-4 group">

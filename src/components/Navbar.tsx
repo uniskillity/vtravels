@@ -33,10 +33,11 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
     { name: 'Home', href: '/' },
     { name: 'Tours', href: '/tours' },
     { name: 'Destinations', href: '/destinations' },
-    { name: 'Airline Tickets', href: '/airline-tickets' },
+    { name: 'Flights', href: '/airline-tickets' },
+    { name: 'Buses', href: '/bus' },
     { name: 'Hotels', href: '/hotels' },
-    { name: 'Transport', href: '/transport' },
-    { name: 'Custom Trip', href: '/custom-trip' },
+    { name: '4x4 Transport', href: '/transport' },
+    { name: 'Visas', href: '/visas' },
     { name: 'About', href: '/about' },
     { name: 'Contact', href: '/contact' }
   ];
@@ -136,24 +137,36 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
               </button>
 
               {servicesDropdownOpen && (
-                <div className="absolute top-full left-0 mt-1 w-56 bg-[#FDFCF9] rounded-2xl shadow-xl border border-[#E5D9C3] py-2 z-50 animate-in fade-in zoom-in-95 duration-150">
+                <div className="absolute top-full left-0 mt-1 w-64 bg-[#FDFCF9] rounded-2xl shadow-xl border border-[#E5D9C3] py-2 z-50 animate-in fade-in zoom-in-95 duration-150">
                   <a
                     href="/airline-tickets"
                     className="flex items-center px-4 py-2.5 text-xs font-semibold text-[#2D2D2D] hover:bg-[#F2EDE4] hover:text-[#3D4A3E]"
                   >
-                    <Plane className="w-4 h-4 mr-2 text-[#D97706]" /> Airline Tickets
+                    <Plane className="w-4 h-4 mr-2 text-[#D97706]" /> Flight Tickets (Skardu / Gilgit)
+                  </a>
+                  <a
+                    href="/bus"
+                    className="flex items-center px-4 py-2.5 text-xs font-semibold text-[#2D2D2D] hover:bg-[#F2EDE4] hover:text-[#3D4A3E]"
+                  >
+                    <Car className="w-4 h-4 mr-2 text-[#D97706]" /> Intercity Bus Booking
                   </a>
                   <a
                     href="/hotels"
                     className="flex items-center px-4 py-2.5 text-xs font-semibold text-[#2D2D2D] hover:bg-[#F2EDE4] hover:text-[#3D4A3E]"
                   >
-                    <Building className="w-4 h-4 mr-2 text-[#3D4A3E]" /> Hotel Booking Assistance
+                    <Building className="w-4 h-4 mr-2 text-[#3D4A3E]" /> Hotels & Resorts
                   </a>
                   <a
                     href="/transport"
                     className="flex items-center px-4 py-2.5 text-xs font-semibold text-[#2D2D2D] hover:bg-[#F2EDE4] hover:text-[#3D4A3E]"
                   >
-                    <Car className="w-4 h-4 mr-2 text-[#D97706]" /> 4x4 Prado & Transport
+                    <Car className="w-4 h-4 mr-2 text-[#D97706]" /> 4x4 Prado & Mountain Fleet
+                  </a>
+                  <a
+                    href="/visas"
+                    className="flex items-center px-4 py-2.5 text-xs font-semibold text-[#2D2D2D] hover:bg-[#F2EDE4] hover:text-[#3D4A3E]"
+                  >
+                    <Sparkles className="w-4 h-4 mr-2 text-[#D97706]" /> Visa Consultancy
                   </a>
                   <a
                     href="/custom-trip"
@@ -244,7 +257,9 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
             )}
 
             <a
-              href="/custom-trip"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdUFPouNoiypBo8sTesugBspe_KnePnmUC6ph6JkoZ7r-WQYQ/viewform?pli=1"
+              target="_blank"
+              rel="noopener noreferrer"
               className="px-5 py-2.5 rounded-xl bg-[#D97706] hover:bg-[#B45309] text-white font-bold text-sm shadow-md shadow-[#D97706]/20 hover:scale-[1.02] transition-all flex items-center gap-1.5 uppercase tracking-wider"
             >
               <Sparkles className="w-4 h-4" /> Book Now
@@ -337,11 +352,13 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath }) => {
             )}
 
             <a
-              href="/custom-trip"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdUFPouNoiypBo8sTesugBspe_KnePnmUC6ph6JkoZ7r-WQYQ/viewform?pli=1"
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}
-              className="block w-full text-center py-3 rounded-xl bg-emerald-700 text-white font-bold text-sm shadow-md"
+              className="block w-full text-center py-3 rounded-xl bg-[#D97706] hover:bg-[#B45309] text-white font-bold text-sm shadow-md uppercase tracking-wider"
             >
-              Plan Custom Trip
+              Book Now (Flight Request)
             </a>
           </div>
         </div>

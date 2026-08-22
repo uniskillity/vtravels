@@ -21,9 +21,13 @@ import {
   PhoneCall,
   BedDouble,
   CarTaxiFront,
-  Flame
+  Flame,
+  ExternalLink
 } from 'lucide-react';
 import { FlightCabinClass, FlightTripType } from '../../types';
+
+export const GOOGLE_FLIGHT_FORM_URL =
+  'https://docs.google.com/forms/d/e/1FAIpQLSdUFPouNoiypBo8sTesugBspe_KnePnmUC6ph6JkoZ7r-WQYQ/viewform?pli=1';
 
 export interface MultiCityLeg {
   id: string;
@@ -782,7 +786,7 @@ export const BookingSearchTabs: React.FC<BookingSearchTabsProps> = ({
             </div>
 
             {/* Direct filter & Action button */}
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 pt-1">
+            <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 pt-1 border-t border-[#E5D9C3]/50">
               <label className="flex items-center gap-2 text-xs font-semibold text-[#3D4A3E] cursor-pointer select-none">
                 <input
                   type="checkbox"
@@ -793,14 +797,28 @@ export const BookingSearchTabs: React.FC<BookingSearchTabsProps> = ({
                 <span>Direct non-stop flights only (Islamabad ↔ Skardu / Gilgit)</span>
               </label>
 
-              <button
-                type="submit"
-                id="search-flights-btn"
-                className="w-full sm:w-auto px-8 py-3.5 bg-[#D97706] hover:bg-[#B45309] text-white font-bold rounded-xl shadow-lg shadow-[#D97706]/20 transition flex items-center justify-center gap-2 uppercase text-xs tracking-wider min-h-[44px]"
-              >
-                <Search className="w-4 h-4" />
-                <span>Search Flights</span>
-              </button>
+              <div className="flex flex-col sm:flex-row items-center gap-3">
+                <a
+                  href={GOOGLE_FLIGHT_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full sm:w-auto px-6 py-3.5 bg-[#3D4A3E] hover:bg-[#2A342B] text-white font-bold rounded-xl shadow-md transition flex items-center justify-center gap-2 uppercase text-xs tracking-wider min-h-[44px]"
+                  title="Fill out V Travels Flight Booking Request Form"
+                >
+                  <Sparkles className="w-4 h-4 text-[#D97706]" />
+                  <span>Book Now (Request Form)</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+
+                <button
+                  type="submit"
+                  id="search-flights-btn"
+                  className="w-full sm:w-auto px-7 py-3.5 bg-[#D97706] hover:bg-[#B45309] text-white font-bold rounded-xl shadow-lg shadow-[#D97706]/20 transition flex items-center justify-center gap-2 uppercase text-xs tracking-wider min-h-[44px]"
+                >
+                  <Search className="w-4 h-4" />
+                  <span>Search Live Schedules</span>
+                </button>
+              </div>
             </div>
           </form>
         </div>

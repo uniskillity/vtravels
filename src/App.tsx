@@ -49,19 +49,27 @@ export default function App() {
       return <DestinationsPage />;
     }
 
-    if (path === '/airline-tickets') {
+    if (path === '/airline-tickets' || path === '/flights' || path === '/flight-search') {
       return <ServicePage type="airline" />;
     }
 
-    if (path === '/hotels') {
+    if (path === '/bus' || path === '/buses' || path === '/bus-tickets') {
+      return <ServicePage type="bus" />;
+    }
+
+    if (path === '/hotels' || path === '/hotel') {
       return <ServicePage type="hotel" />;
     }
 
-    if (path === '/transport') {
+    if (path === '/transport' || path === '/car-rental') {
       return <ServicePage type="transport" />;
     }
 
-    if (path === '/custom-trip') {
+    if (path === '/visas' || path === '/visa') {
+      return <ServicePage type="visa" />;
+    }
+
+    if (path === '/custom-trip' || path === '/custom-itinerary') {
       return <ServicePage type="custom-trip" />;
     }
 
