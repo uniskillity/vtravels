@@ -91,16 +91,18 @@ export const HomePage: React.FC = () => {
 
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
-              href="/tours"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdUFPouNoiypBo8sTesugBspe_KnePnmUC6ph6JkoZ7r-WQYQ/viewform?pli=1"
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-full sm:w-auto px-8 py-4 bg-[#D97706] hover:bg-[#B45309] text-white font-bold rounded-xl shadow-xl shadow-[#D97706]/20 hover:scale-105 transition-all text-xs uppercase tracking-wider flex items-center justify-center gap-2"
             >
-              Explore Tours <ArrowRight className="w-4 h-4" />
+              <Sparkles className="w-4 h-4" /> Book Now <ArrowRight className="w-4 h-4" />
             </a>
             <a
-              href="/custom-trip"
+              href="/tours"
               className="w-full sm:w-auto px-8 py-4 bg-[#3D4A3E]/80 hover:bg-[#3D4A3E] text-[#FDFCF9] border border-[#E5D9C3]/40 backdrop-blur-md font-bold rounded-xl transition-all text-xs uppercase tracking-wider flex items-center justify-center gap-2"
             >
-              <Sparkles className="w-4 h-4 text-[#D97706]" /> Plan My Custom Trip
+              Explore Packages
             </a>
           </div>
 

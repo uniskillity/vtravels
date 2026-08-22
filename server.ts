@@ -222,6 +222,12 @@ function loadDb() {
       const raw = fs.readFileSync(DB_FILE, 'utf-8');
       const parsed = JSON.parse(raw);
       db = { ...db, ...parsed };
+
+      // Ensure db.flights is updated with latest live status data & all airlines
+      if (!parsed.flights || parsed.flights.length < INITIAL_FLIGHTS.length || !parsed.flights[0]?.liveStatus) {
+        db.flights = INITIAL_FLIGHTS;
+        saveDb();
+      }
       console.log('[DB] Loaded database from disk.');
     } else {
       saveDb();

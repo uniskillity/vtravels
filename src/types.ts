@@ -101,6 +101,13 @@ export interface Flight {
   aircraft: string; // e.g. "Airbus A320"
   mealIncluded: boolean;
   featuredDeal?: boolean;
+  liveStatus?: 'On Time' | 'Boarding' | 'Departed' | 'En Route' | 'Landed' | 'Delayed' | 'Scheduled' | 'Weather Standby';
+  terminal?: string;
+  gate?: string;
+  routeType?: 'Northern Sector' | 'Domestic Trunk' | 'International Feeder' | 'Charter Mountain';
+  flightRemarks?: string;
+  altitudeFt?: number;
+  groundSpeedKts?: number;
 }
 
 export interface FlightPassenger {

@@ -395,16 +395,18 @@ export const DashboardPage: React.FC = () => {
                 </p>
                 <div className="flex justify-center gap-3 pt-2">
                   <a
-                    href="/airline-tickets"
-                    className="px-5 py-2.5 bg-[#D97706] text-white font-bold text-xs uppercase tracking-wider rounded-xl"
+                    href="https://docs.google.com/forms/d/e/1FAIpQLSdUFPouNoiypBo8sTesugBspe_KnePnmUC6ph6JkoZ7r-WQYQ/viewform?pli=1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-5 py-2.5 bg-[#D97706] hover:bg-[#B45309] text-white font-bold text-xs uppercase tracking-wider rounded-xl shadow-md transition"
                   >
-                    Search Flights
+                    Book Now
                   </a>
                   <a
-                    href="/tours"
-                    className="px-5 py-2.5 bg-[#3D4A3E] text-white font-bold text-xs uppercase tracking-wider rounded-xl"
+                    href="/airline-tickets"
+                    className="px-5 py-2.5 bg-[#3D4A3E] hover:bg-[#2A342B] text-white font-bold text-xs uppercase tracking-wider rounded-xl transition"
                   >
-                    Explore Tours
+                    Search Flights
                   </a>
                 </div>
               </div>
